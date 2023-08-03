@@ -1,4 +1,8 @@
+
 #include "Weapon.hpp"
+
+#ifndef __HUMANA_HPP__
+#define __HUMANA_HPP__
 
 class HumanA {
 private :
@@ -11,3 +15,5 @@ public :
 
     void attack();
 };
+
+#endif

@@ -5,4 +5,5 @@ int main () {
     z->announce();
     randomChump("Fin");
     randomChump("Me");
+    return 0;
 }

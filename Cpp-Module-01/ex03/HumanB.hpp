@@ -1,5 +1,8 @@
 #include "Weapon.hpp"
 
+#ifndef __HUMANB_HPP__
+#define __HUMANB_HPP__
+
 class HumanB {
 private :
     Weapon *B;
@@ -13,3 +16,4 @@ public :
 
     void setWeapon(Weapon &type);
 };
+#endif

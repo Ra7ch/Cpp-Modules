@@ -1,4 +1,4 @@
-#incldude "Weapon.hpp"
+#include "Weapon.hpp"
 
 const std::string &Weapon::getType() const {
     return (type);

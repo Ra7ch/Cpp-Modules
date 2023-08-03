@@ -1,5 +1,5 @@
 SRCS	= main.cpp
-OBJS	= ${SRCS:.c=.o}
+OBJS	= ${SRCS:.cpp=.o}
 CFLAGS	= -Wall -Wextra -Werror -std=c++98
 RM		= rm -rf
 NAME	= mem

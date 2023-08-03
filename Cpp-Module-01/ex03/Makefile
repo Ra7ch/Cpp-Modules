@@ -1,8 +1,8 @@
-SRCS	= main.cpp Weapon.hpp Weapon.cpp HumanA.hpp HumanA.cpp HumanB.hpp HumanB.cpp
-OBJS	= ${SRCS:.c=.o}
+SRCS	= main.cpp Weapon.cpp HumanA.cpp HumanB.cpp
+OBJS	= ${SRCS:.cpp=.o}
 CFLAGS	= -Wall -Wextra -Werror -std=c++98
 RM		= rm -rf
-NAME	= megaphone
+NAME	= Humans
 
 all	: ${NAME}
 
