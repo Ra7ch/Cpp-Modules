@@ -10,6 +10,7 @@ private :
 
 public :
     //Default constructor
+    ClapTrap() : name("default"), hit(10), energy(10), damage(0) { std::cout << "ClapTrap default constructor called." << std::endl; }
     ClapTrap (const std::string& n) : name(n), hit(10), energy(10), damage(0) { std::cout << "ClapTrap default constructor called for " << n << "." << std::endl; }
 
     //Copy constructor
@@ -91,6 +92,7 @@ public :
 class ScavTrap : public ClapTrap {
 public :
     // Constructor for ScavTrap.
+    ScavTrap() : ClapTrap() { std::cout << "ScavTrap default constructor called." << std::endl; }
     ScavTrap (const std::string& n) : ClapTrap(n) {
         set_hit (100);
         set_energy (50);
@@ -133,6 +135,7 @@ public :
 class FragTrap : public ClapTrap {
 public :
     // Constructor for FragTrap.
+    FragTrap() : ClapTrap() {std::cout << "FragTrap default constructor called." << std::endl;}
     FragTrap (const std::string& n) : ClapTrap(n) {
         set_hit (100);
         set_energy (100);
