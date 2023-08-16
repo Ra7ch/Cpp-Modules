@@ -323,10 +323,15 @@ void	DiamondTrap::attack(std::string const &target)
 int main() {
     DiamondTrap diamond("diamond");
 
-    diamond.attack("target"); // Calls ScavTrap's attack(const std::string&)
-    diamond.highFivesGuys();   // Calls FragTrap's highFivesGuys()
-    diamond.whoAmI();          // Calls DiamondTrap's whoAmI()
-
+    diamond.attack("target"); 
+    diamond.highFivesGuys();   
+    diamond.whoAmI();
+    std::cout<< "\n" << std::endl;
+    diamond.takeDamage(99);
+    DiamondTrap b(DiamondTrap("hello"));     
+    b.attack("someone");
+    b.takeDamage(1);
+    b.attack("someone");
     return 0;
 }
 

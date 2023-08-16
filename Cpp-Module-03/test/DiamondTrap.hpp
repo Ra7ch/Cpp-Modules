@@ -90,7 +90,7 @@ public :
     ~ClapTrap () { std::cout << "ClapTrap Destructor Called." << std::endl; }
 };
 
-class ScavTrap : public virtual ClapTrap {
+class ScavTrap : virtual public  ClapTrap {
 public :
     // Constructor for ScavTrap.
     ScavTrap() : ClapTrap() { std::cout << "ScavTrap default constructor called." << std::endl; }
@@ -117,14 +117,14 @@ public :
     }
 
     // Special member function for ScavTrap
-    void guardGate() { std::cout << "ScavTrap " << get_name() << " is now in Gate keeper mode." << std::endl; }
+    void guardGate() { std::cout << "ScavTrap from ClapTrap " << get_name() << " is now in Gate keeper mode." << std::endl; }
 
     void attack(const std::string& target) {
         if (get_energy() == 0 || get_hit() == 0) {
-            std::cout << "ScavTrap " << get_name() << " can't attack due to lack of hit points or energy points." << std::endl;
+            std::cout << "ScavTrap from ClapTrap " << get_name() << " can't attack due to lack of hit points or energy points." << std::endl;
             return;
         }
-        std::cout << "ScavTrap " << get_name() << " attacks " << target << ", causing " << get_damage() << " points of damage!" << std::endl;
+        std::cout << "ScavTrap from ClapTrap " << get_name() << " attacks " << target << ", causing " << get_damage() << " points of damage!" << std::endl;
         set_energy(get_energy() - 1);
     }
 
@@ -134,7 +134,7 @@ public :
 };
 
 
-class FragTrap : public virtual ClapTrap {
+class FragTrap : virtual public  ClapTrap {
 public :
     // Constructor for FragTrap.
     FragTrap() : ClapTrap() {std::cout << "FragTrap default constructor called." << std::endl;}
@@ -161,18 +161,18 @@ public :
     }
 
     // Special member function for FragTrap
-    void highFivesGuys() { std::cout << "FragTrap " << get_name() << " give a highfive." << std::endl; }
+    void highFivesGuys() { std::cout << "FragTrap from ClapTrap " << get_name() << " gives a highfive." << std::endl; }
 
-    void attack(const std::string& target) {
-        if (get_energy() == 0 || get_hit() == 0) {
-            std::cout << "FragTrap " << get_name() << " can't attack due to lack of hit points or energy points." << std::endl;
-            return;
-        }
-        std::cout << "FragTrap " << get_name() << " attacks " << target << ", causing " << get_damage() << " points of damage!" << std::endl;
-        set_energy(get_energy() - 1);
-    }
+    // void attack(const std::string& target) {
+    //     if (get_energy() == 0 || get_hit() == 0) {
+    //         std::cout << "FragTrap from ClapTrap " << get_name() << " can't attack due to lack of hit points or energy points." << std::endl;
+    //         return;
+    //     }
+    //     std::cout << "FragTrap from ClapTrap " << get_name() << " attacks " << target << ", causing " << get_damage() << " points of damage!" << std::endl;
+    //     set_energy(get_energy() - 1);
+    // }
 
     //Destructor
-    ~FragTrap () { std::cout << "Frag Trap Destructor Called." << std::endl; }
+    ~FragTrap () { std::cout << "FragTrap Destructor Called." << std::endl; }
 
 };
