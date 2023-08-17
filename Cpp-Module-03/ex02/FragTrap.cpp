@@ -3,7 +3,7 @@
  // Constructor for FragTrap.
     FragTrap::FragTrap() : ClapTrap() { std::cout << "FragTrap from ClapTrap default constructor called." << std::endl; }
 
-    FragTrap::FragTrap(const char *n) : ClapTrap(n)
+    FragTrap::FragTrap(const char *n) : ClapTrap((n == NULL || *n == 0) ? n = "default" : std::string(n))
     {
         set_hit(100);
         set_energy(100);

@@ -2,12 +2,12 @@
 
 int main() {
     ClapTrap clap("clap");
-    ScavTrap scav("scav");
+    ScavTrap scav("");
 
     clap.attack(NULL);
     scav.attack(NULL);
     ScavTrap scav2(NULL);
-    scav2.attack("me");
+    scav2.attack("");
     scav2.takeDamage(100);
     scav.guardGate();
     scav2.attack("me");

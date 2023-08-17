@@ -3,7 +3,7 @@
 // Constructor for ScavTrap.
 ScavTrap::ScavTrap() : ClapTrap() { std::cout << "ScavTrap from ClapTrap default constructor called." << std::endl; }
 
-ScavTrap::ScavTrap(const char *n) : ClapTrap(n)
+ScavTrap::ScavTrap(const char *n) : ClapTrap((n == NULL || *n == 0) ? n = "default" : std::string(n))
 {
     set_hit(100);
     set_energy(50);
@@ -58,6 +58,8 @@ void ScavTrap::attack(const char *target)
         std::cout << "ScavTrap from Claptrap " << get_name() << " can't attack someone that isn't born yet." << std::endl;
         return;
     }
+    else if (*target == 0)
+        target = "<uknown>";
     attack(std::string(target));
 }
 

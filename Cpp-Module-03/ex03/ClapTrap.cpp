@@ -4,7 +4,7 @@ ClapTrap::ClapTrap() : name("default"), hit(10), energy(10), damage(0) { std::co
 
 //need to handle null here --->
 ClapTrap::ClapTrap(const char *n) : hit(10), energy(10), damage(0) {
-     if (n==NULL) {name = "default"; std::cout << "ClapTrap default constructor called." << std::endl; }
+     if (n==NULL || *n == 0) {name = "default"; std::cout << "ClapTrap default constructor called." << std::endl; }
     else {
         name = n;
         std::cout << "ClapTrap constructor called for " << n << "." << std::endl; 
@@ -40,6 +40,8 @@ void ClapTrap::attack(const char *target)
         std::cout << "ClapTrap " << name << " can't attack someone that isn't born yet." << std::endl;
         return;
     }
+    else if (*target == 0)
+        target = "<uknown>";
     attack(std::string(target));
 }
 
