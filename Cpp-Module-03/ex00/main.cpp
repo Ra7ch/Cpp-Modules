@@ -7,7 +7,7 @@ int main () {
     ClapTrap clap3("dasdsad");
     
     clap1.attack(NULL);
-    clap3.attack("dsad");
+    clap3.attack("");
     clap3.takeDamage(44);
     clap3.beRepaired(1);
     clap3.attack("ds");
