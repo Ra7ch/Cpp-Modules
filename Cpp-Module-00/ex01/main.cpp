@@ -4,7 +4,10 @@
 
 
 int numeric_or_not(std::string input) {
-    for (int i = 0; input[i]; i++) {
+    int j = 0;
+    if (input[0] == '-' || input[0] == '+')
+        j++;
+    for (int i = j; input[i]; i++) {
         if (!std::isdigit(input[i]))
             return 1;
     }
@@ -54,7 +57,8 @@ int main() {
                 std::cin.clear();
                 continue;
             }
-            index = std::stoi(input);
+            const char* str = input.c_str();
+            index = atoi(str);
             book.display_contact_detail(index - 1);
         } else if (input == "EXIT" || std::cin.eof())
             break;

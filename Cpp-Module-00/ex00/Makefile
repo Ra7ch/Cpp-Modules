@@ -1,13 +1,14 @@
 SRCS	= megaphone.cpp
-OBJS	= ${SRCS:.c=.o}
+OBJS	= ${SRCS:.cpp=.o}
 CFLAGS	= -Wall -Wextra -Werror -std=c++98
 RM		= rm -rf
 NAME	= megaphone
+CXX		= c++
 
 all	: ${NAME}
 
 ${NAME} : ${OBJS}
-	c++ ${CFLAGS} ${SRCS} -o ${NAME}
+	${CXX} ${CFLAGS} ${SRCS} -o ${NAME}
 
 clean :
 	${RM} ${OBJS}
