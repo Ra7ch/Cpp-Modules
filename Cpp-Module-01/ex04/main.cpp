@@ -6,14 +6,14 @@
 /*   By: raitmous <raitmous@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/08/23 03:43:21 by raitmous          #+#    #+#             */
-/*   Updated: 2023/08/23 03:43:22 by raitmous         ###   ########.fr       */
+/*   Updated: 2023/08/23 04:01:21 by raitmous         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <fstream>
 #include <iostream>
 
-void replace_s1(const std::string &s1, const std::string &s2, std::string &line, std::ofstream &file)
+void replace_s1(const std::string &s1, const std::string &s2, std::string &line)
 {
     std::string n_line;
     size_t i = 0;
@@ -35,7 +35,6 @@ void replace_s1(const std::string &s1, const std::string &s2, std::string &line,
         else
         {
             n_line += line.substr(i, index - i);
-            file << "";
             n_line += s2;
             i = index + s1.length();
         }
@@ -67,7 +66,7 @@ int main(int argc, char **argv)
         }
         while (std::getline(file, line))
         {
-            replace_s1(s1, s2, line, r_file);
+            replace_s1(s1, s2, line);
             r_file << line << std::endl;
         }
         file.close();

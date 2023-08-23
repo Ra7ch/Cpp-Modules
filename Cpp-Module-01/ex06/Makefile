@@ -6,7 +6,7 @@
 #    By: raitmous <raitmous@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2023/08/23 03:44:01 by raitmous          #+#    #+#              #
-#    Updated: 2023/08/23 03:44:02 by raitmous         ###   ########.fr        #
+#    Updated: 2023/08/23 22:36:25 by raitmous         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -14,7 +14,7 @@ SRCS	= main.cpp Harl.cpp
 OBJS	= ${SRCS:.cpp=.o}
 CXXFLAGS	= -Wall -Wextra -Werror -std=c++98
 RM		= rm -rf
-NAME	= Harl
+NAME	= harlFilter
 CXX		= c++
 
 all	: ${NAME}

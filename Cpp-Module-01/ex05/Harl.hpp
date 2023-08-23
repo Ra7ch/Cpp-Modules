@@ -6,7 +6,7 @@
 /*   By: raitmous <raitmous@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/08/23 03:43:34 by raitmous          #+#    #+#             */
-/*   Updated: 2023/08/23 03:43:35 by raitmous         ###   ########.fr       */
+/*   Updated: 2023/08/23 04:04:51 by raitmous         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,9 +22,7 @@ private:
 
     void debug();
     void info();
-
     void warning();
-
     void error();
 
 public:

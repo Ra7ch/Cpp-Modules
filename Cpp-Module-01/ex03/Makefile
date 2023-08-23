@@ -6,13 +6,13 @@
 #    By: raitmous <raitmous@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2023/08/23 03:42:42 by raitmous          #+#    #+#              #
-#    Updated: 2023/08/23 03:42:43 by raitmous         ###   ########.fr        #
+#    Updated: 2023/08/23 22:11:02 by raitmous         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 SRCS	= main.cpp Weapon.cpp HumanA.cpp HumanB.cpp
 OBJS	= ${SRCS:.cpp=.o}
-CXXFLAGS	= -Wall -Wextra -Werror -std=c++98
+CXXFLAGS= -Wall -Wextra -Werror -std=c++98
 RM		= rm -rf
 NAME	= Humans
 CXX		= c++
