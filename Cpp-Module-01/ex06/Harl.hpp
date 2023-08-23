@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   Harl.hpp                                           :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: raitmous <raitmous@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2023/08/23 03:43:50 by raitmous          #+#    #+#             */
+/*   Updated: 2023/08/23 03:43:51 by raitmous         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include <iostream>
 #include <string>
 
@@ -6,7 +18,7 @@
 
 class Harl {
 private:
-    typedef void (Harl::*ComplainFunc)();
+    typedef void (Harl::*FPtr)();
 
     void debug() {
         std::cout

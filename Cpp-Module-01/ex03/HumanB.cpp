@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   HumanB.cpp                                         :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: raitmous <raitmous@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2023/08/23 03:42:10 by raitmous          #+#    #+#             */
+/*   Updated: 2023/08/23 03:42:11 by raitmous         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "HumanB.hpp"
 
 void HumanB::attack() {
@@ -8,6 +20,6 @@ void HumanB::attack() {
     }
 }
 
-void HumanB::setWeapon(Weapon &type) {
+void HumanB::setWeapon(Weapon& type) {
     B = &type;
 }
